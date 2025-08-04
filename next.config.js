@@ -1,13 +1,7 @@
 module.exports = {
   images: {
-    formats: ["image/avif", "image/webp"],
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "res.cloudinary.com",
-        port: "",
-        pathname: "/my-account/**",
-      },
-    ],
+    loader: 'custom',
+    loaderFile:"/loader.js",
+    path: 'https://res.cloudinary.com/dhq9acwqr/image/upload/',
   },
 };

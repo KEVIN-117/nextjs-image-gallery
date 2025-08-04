@@ -5,13 +5,7 @@ import type { ImageProps } from "../utils/types";
 import { useLastViewedPhoto } from "../utils/useLastViewedPhoto";
 import SharedModal from "./SharedModal";
 
-export default function Carousel({
-  index,
-  currentPhoto,
-}: {
-  index: number;
-  currentPhoto: ImageProps;
-}) {
+export default function Carousel({index, currentPhoto}: { index: number; currentPhoto: ImageProps; }) {
   const router = useRouter();
   const [, setLastViewedPhoto] = useLastViewedPhoto();
 
